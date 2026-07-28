@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Yoltek | Hazlo digital, hazlo simple</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist:wght@400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&family=JetBrains+Mono:wght@500&display=block"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind vía CDN: adecuado para prototipos; para producción se recomienda
+       migrar a una build con PostCSS (ver notas de buenas prácticas). -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary/30 selection:text-primary">
+
+  <!-- Barra de navegación -->
+  <header>
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(0,210,255,0.1)]">
+      <div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+        <div class="flex items-center gap-2">
+          <img
+            alt="Yoltek Logo"
+            class="h-10 w-auto object-contain"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYXB3UIasLAJDIe-aAKCKpJoI_fFrjtwlbBQe50t-PDf9DE5lCe3RnvojKRybdpsDgZbDn0uvSrxbj3bdJSjmtRCeBcoTddx6j03U8OoJBkl9g8n307bXGNdCsiuSWPnZAPYmgK1sSiVzGCkre8gOprwxLTKk7fjmOaFCRAIpOFae5HhSLZp6x3ynGuE_FsBk4fo1XLHLsk-B0CB3cDK5rGpEeqxbMAq2B50Dnv1OPt49QyL4YuxDdYaNsBzrn3uJnTak"
+          />
+        </div>
+        <div class="hidden md:flex items-center gap-8">
+          <a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#services">Servicios</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#success-cases">Casos de exito</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#about">Sobre nosotros</a>
+        </div>
+        <button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-xl font-bold active:scale-95 transition-transform hover:bg-primary hover:text-on-primary">
+          Contact Us
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-16">
+
+    <!-- Hero -->
+    <section class="relative min-h-[90vh] flex items-center px-margin-mobile md:px-margin-desktop py-24 overflow-hidden">
+      <div class="absolute inset-0 z-0 opacity-30" aria-hidden="true">
+        <div class="absolute top-[-10%] right-[-10%] w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-secondary-container/30 rounded-full blur-[100px]"></div>
+      </div>
+
+      <div class="max-w-container-max mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
+        <div class="space-y-8">
+          <div class="inline-flex items-center gap-2 px-4 py-1 bg-primary/10 border border-primary/20 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            <span class="text-label-caps text-primary uppercase">Innovación Digital</span>
+          </div>
+
+          <h1 class="text-headline-xl text-on-surface leading-tight">
+            Hazlo digital,<br /><span class="text-primary-container">hazlo simple.</span>
+          </h1>
+
+          <p class="text-lg text-on-surface-variant max-w-xl">
+            Acompañamos a tu empresa en el viaje de la transformación tecnológica.
+            Creamos soluciones precisas que optimizan procesos y conectan personas.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-4">
+            <button class="px-8 py-4 bg-primary-container text-on-primary-container font-bold rounded-xl shadow-lg shadow-primary/20 hover:scale-105 transition-transform">
+              Comenzar ahora
+            </button>
+            <button class="px-8 py-4 bg-surface-container border border-outline-variant/30 text-on-surface font-medium rounded-xl hover:bg-surface-container-high transition-colors">
+              Ver proyectos
+            </button>
+          </div>
+        </div>
+
+        <div class="hidden lg:block relative">
+          <div class="relative w-full aspect-square glass-card rounded-3xl overflow-hidden p-4 border border-primary/10">
+            <div class="w-full h-full bg-gradient-to-br from-primary/5 to-secondary/5 rounded-2xl flex items-center justify-center">
+              <img
+                alt="Ilustración representativa de transformación digital"
+                class="w-2/3 h-auto opacity-80 filter brightness-110"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKeDbPaWDKSCxwEc77WYHGxH4xZaG26rwwOPh02SoEgPbHaMvUxa_4NOA0_P0LDsomOyZEqhui_yNqm84_X13Q_4dHjtIWRMpF21YDuYb5Ys4THyJuQNnFR3IQN5WdQ-sndRFmTl2ZxrKyJ1Vc5iyVTwoDTIDLCr2a6cdHb_59-0gRU1FqsxaKg_M_4KPye7ZSKIB5yKE2nEXGZ1iCBMSBR709BJWoPghUM00j6i6irDkJ70lMxqVDmD1s8cxjxmd0HLg"
+              />
+            </div>
+          </div>
+          <div class="absolute -top-8 -right-8 glass-card p-4 rounded-xl animate-bounce shadow-xl border border-primary/20" style="animation-duration: 4s;">
+            <span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+          </div>
+          <div class="absolute -bottom-10 -left-10 glass-card p-4 rounded-xl animate-bounce shadow-xl border border-primary/20" style="animation-duration: 3s; animation-delay: 1s;">
+            <span class="material-symbols-outlined text-secondary text-3xl">rocket_launch</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="services">
+      <div class="max-w-container-max mx-auto">
+        <div class="text-center mb-16 space-y-4">
+          <h2 class="text-headline-lg text-on-surface">Nuestros Servicios</h2>
+          <p class="text-body-md text-on-surface-variant max-w-2xl mx-auto">
+            Soluciones integrales diseñadas para la eficiencia y el crecimiento sostenido de tu negocio.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+          <article class="glass-card p-10 rounded-3xl flex flex-col items-start gap-6 group hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,210,255,0.1)]">
+            <div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+              <span class="material-symbols-outlined text-4xl">smart_toy</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-on-surface">Chatbots</h3>
+            <p class="text-on-surface-variant">
+              Conversaciones inteligentes automatizadas que mejoran la experiencia de tus clientes 24/7.
+            </p>
+            <a class="mt-auto inline-flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+              Conocer más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="glass-card p-10 rounded-3xl flex flex-col items-start gap-6 group hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,210,255,0.1)]">
+            <div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+              <span class="material-symbols-outlined text-4xl">web</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-on-surface">Páginas Web</h3>
+            <p class="text-on-surface-variant">
+              Diseños modernos, rápidos y adaptables a cualquier dispositivo para destacar tu marca.
+            </p>
+            <a class="mt-auto inline-flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+              Conocer más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="glass-card p-10 rounded-3xl flex flex-col items-start gap-6 group hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,210,255,0.1)]">
+            <div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+              <span class="material-symbols-outlined text-4xl">precision_manufacturing</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-on-surface">Soluciones Tecnológicas</h3>
+            <p class="text-on-surface-variant">
+              Software a medida y estrategia digital personalizada para resolver desafíos complejos.
+            </p>
+            <a class="mt-auto inline-flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+              Conocer más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Casos de éxito -->
+    <section class="py-24 px-margin-mobile md:px-margin-desktop" id="success-cases">
+      <div class="max-w-container-max mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+          <div>
+            <h2 class="text-headline-lg text-on-surface">Casos de Éxito</h2>
+            <p class="text-body-md text-on-surface-variant">Resultados tangibles para empresas que confiaron en nosotros.</p>
+          </div>
+          <button class="text-primary font-bold border-b-2 border-primary/30 hover:border-primary transition-all">
+            Ver todos los casos
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+          <article class="group cursor-pointer">
+            <div class="relative h-72 rounded-3xl overflow-hidden mb-6 border border-white/5">
+              <img
+                alt="Caso de éxito: Global Finance Corp"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvkywMp7dLc3TW7imoU3Yitjf4BGwUozGgkAEY4kz_Kf4961rcnbdQrblETluCv1crLl1156Gh6Ml7N8ZUZonkZUfkc7ftEZz35IpcwChIJEXNQZB2UoGfDOBsZx95wzfTFRX3Uc33p8OUJZM19a9U4bEf5zCBOglHuidvf3CfI04nluzcXwdC-vXUnH4Rim1O2e1p2BY1NdA6Nkk23c3fgWWzdo_m0TLwkLXRVnUTaQm6Jsh6agh-Cw"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+              <div class="absolute bottom-6 left-6">
+                <span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full uppercase tracking-wider backdrop-blur-md border border-primary/20">Fintech</span>
+              </div>
+            </div>
+            <h4 class="text-2xl font-semibold text-on-surface">Global Finance Corp</h4>
+            <p class="text-on-surface-variant mt-2">
+              Automatización de atención al cliente que redujo los tiempos de espera en un 60%.
+            </p>
+          </article>
+
+          <article class="group cursor-pointer">
+            <div class="relative h-72 rounded-3xl overflow-hidden mb-6 border border-white/5">
+              <img
+                alt="Caso de éxito: LogisTech Solutions"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMQcZ1x9K-tgQt8VOpyfzkYHQD3MO8jly_MQVUxSdxw6eehmdTM7skvyXgU63ZkdaIOW1Q6AYINjbea882wsgHjhFTj04j05sfh_loqtb_vUzdGQYD-cRSjBf_zAS6yhklBUD_T9U9HLZ73l-a3ZVLGYa4bhArI8aoxrvf2MFtJS1hYqMOyGXItEHnE7h0eBIzGVaaI8rkW8eujSjxQpUKxvn6C5OK0Arxr5Q_EFSaEPqpaiZf_xkTIQ"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+              <div class="absolute bottom-6 left-6">
+                <span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full uppercase tracking-wider backdrop-blur-md border border-primary/20">Logística</span>
+              </div>
+            </div>
+            <h4 class="text-2xl font-semibold text-on-surface">LogisTech Solutions</h4>
+            <p class="text-on-surface-variant mt-2">
+              Implementación de plataforma de tracking en tiempo real para flotas internacionales.
+            </p>
+          </article>
+
+          <article class="group cursor-pointer">
+            <div class="relative h-72 rounded-3xl overflow-hidden mb-6 border border-white/5">
+              <img
+                alt="Caso de éxito: Urban Wear S.A."
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZSm-IB2tcU8Z9_t466AcvhzbALQDUIONumVDV87g8ZqFctO6Wqlv9KaRgOsPyhLuE0hauVOgwSU8aWonPhMjkwfeAqUOskhOnVeB7_6Jgoc7gZxv99ExEpU7dhvSQ5u3gvw4mIIbQVKJxK4Do6w3xw6f76JrFWj32i0cbQ4vHrxtRTRBtSq303GbLEqcvSThZJZRXUPu9NJwQCu17FiOa7m0yo31pX6kgxVtqnNZREHb2vZiFPKSpoA"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+              <div class="absolute bottom-6 left-6">
+                <span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full uppercase tracking-wider backdrop-blur-md border border-primary/20">Retail</span>
+              </div>
+            </div>
+            <h4 class="text-2xl font-semibold text-on-surface">Urban Wear S.A.</h4>
+            <p class="text-on-surface-variant mt-2">
+              Rediseño de e-commerce que aumentó la tasa de conversión móvil en un 45%.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conócenos -->
+    <section class="py-24 px-margin-mobile md:px-margin-desktop relative bg-surface-container-low overflow-hidden" id="about">
+      <div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="order-2 lg:order-1">
+          <div class="relative rounded-[2rem] overflow-hidden border border-primary/10 shadow-2xl">
+            <img
+              alt="Equipo de Yoltek trabajando"
+              class="w-full aspect-[4/3] object-cover"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCswqlVfv141w7wFx0rmPNkVGjx5XAdHar09avLfatAxBq5kNEC0jT_RkS3alNwX26PXY9Is3EksDkWgTHIayPwqqCQ9ZKVwPBDpbGjGYjWBTXAsUrNB5pqYHjwILCMv9JHrBX4PfjExgnzsyN7fHpe0wRF732YFsrzOQwFo5TnAlAC7jW8nSiQ1oWNy9TWac7zd_RdCBgBGovwebqlPuewrEUob3tgxJNywOoNB-yLw6fgRlQ-GfUlDA"
+            />
+            <div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 space-y-8">
+          <h2 class="text-headline-lg text-on-surface">Conócenos</h2>
+          <h3 class="text-3xl font-bold text-primary-container">Nuestra misión es hacer la tecnología simple.</h3>
+          <p class="text-on-surface-variant leading-relaxed">
+            En Yoltek, creemos que la complejidad técnica no debería ser una barrera para el éxito.
+            Nacimos con la visión de democratizar el acceso a herramientas digitales avanzadas,
+            transformando procesos difíciles en experiencias fluidas y naturales.
+          </p>
+          <p class="text-on-surface-variant leading-relaxed">
+            Nuestro equipo combina la pasión por el código con una mentalidad orientada al usuario,
+            asegurando que cada línea que escribimos aporte valor real a tu operación diaria.
+          </p>
+          <div class="grid grid-cols-2 gap-8 pt-4">
+            <div>
+              <p class="text-4xl font-bold text-primary">100+</p>
+              <p class="text-sm text-on-surface-variant uppercase mt-1">Proyectos finalizados</p>
+            </div>
+            <div>
+              <p class="text-4xl font-bold text-primary">24/7</p>
+              <p class="text-sm text-on-surface-variant uppercase mt-1">Soporte técnico</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 px-margin-mobile md:px-margin-desktop">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-headline-lg text-on-surface">Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="glass-card rounded-2xl overflow-hidden border border-white/5">
+            <button
+              class="w-full px-8 py-6 flex justify-between items-center text-left hover:bg-white/5 transition-colors"
+              data-faq-toggle
+              aria-expanded="false"
+            >
+              <span class="text-xl font-semibold text-on-surface">¿Cuánto tiempo toma implementar un chatbot?</span>
+              <span class="material-symbols-outlined transition-transform duration-300 text-primary">expand_more</span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="px-8 pb-6 text-on-surface-variant leading-relaxed">
+                La implementación básica puede tomar entre 1 y 2 semanas, dependiendo de la complejidad
+                de los flujos de conversación y las integraciones requeridas con tus sistemas actuales.
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden border border-white/5">
+            <button
+              class="w-full px-8 py-6 flex justify-between items-center text-left hover:bg-white/5 transition-colors"
+              data-faq-toggle
+              aria-expanded="false"
+            >
+              <span class="text-xl font-semibold text-on-surface">¿Sus diseños web son autogestionables?</span>
+              <span class="material-symbols-outlined transition-transform duration-300 text-primary">expand_more</span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="px-8 pb-6 text-on-surface-variant leading-relaxed">
+                Sí, entregamos nuestras páginas web con paneles de administración intuitivos para que
+                tu equipo pueda actualizar contenidos sin necesidad de conocimientos técnicos profundos.
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden border border-white/5">
+            <button
+              class="w-full px-8 py-6 flex justify-between items-center text-left hover:bg-white/5 transition-colors"
+              data-faq-toggle
+              aria-expanded="false"
+            >
+              <span class="text-xl font-semibold text-on-surface">¿Ofrecen soporte post-lanzamiento?</span>
+              <span class="material-symbols-outlined transition-transform duration-300 text-primary">expand_more</span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="px-8 pb-6 text-on-surface-variant leading-relaxed">
+                Totalmente. Contamos con planes de mantenimiento y soporte continuo para asegurar
+                que tu solución tecnológica evolucione junto con las necesidades de tu negocio.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="w-full py-12 bg-surface-container-lowest border-t border-white/5">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-desktop max-w-container-max mx-auto items-center">
+      <div class="flex flex-col items-center md:items-start gap-4">
+        <img
+          alt="Yoltek Logo"
+          class="h-10 w-auto object-contain"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo7mOgYc0dVAMBslV42s9GMbrCav9TjevEa7wPOPE4ElSqqbyo9YJzuopR_HzKp95sESxNnE2Bp6rRdkrA-HXgnINiBLVHzyqxq_Isi3kFqwacKevZ29IUehYHV6YgJNmr7FixHV_yHuyDpKt2TRlm6_5-Htc95Tzk_xIF52AQ2xFsrMaJSSUCWOMK0dVFFm3SqNacpCmDXTb2J2ukNd45keZwg-rkvVfdmL1yX1Mxq4r2Yj2fLoV4lxny9VwLgit8hqc"
+        />
+        <p class="text-on-surface-variant text-body-sm">Hazlo digital, hazlo simple.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a class="text-on-surface-variant hover:text-primary-fixed-dim transition-colors text-body-sm" href="#">Privacy Policy</a>
+        <a class="text-on-surface-variant hover:text-primary-fixed-dim transition-colors text-body-sm" href="#">Terms of Service</a>
+        <a class="text-on-surface-variant hover:text-primary-fixed-dim transition-colors text-body-sm" href="#">LinkedIn</a>
+      </div>
+      <div class="text-center md:text-right">
+        <p class="text-on-surface-variant text-body-sm">© 2024 Yoltek. Precision Engineered.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Widget de chat -->
+  <div class="fixed bottom-8 right-8 z-[100]">
+    <button class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center chat-bubble-shadow hover:scale-110 active:scale-95 transition-all" id="chat-toggle" aria-label="Abrir chat">
+      <span class="material-symbols-outlined text-3xl">chat</span>
+    </button>
+
+    <div class="absolute bottom-20 right-0 w-[350px] md:w-[400px] glass-card rounded-[2rem] overflow-hidden flex flex-col hidden transform origin-bottom-right transition-all duration-300 scale-0 opacity-0 shadow-2xl border border-primary/20" id="chat-window">
+      <div class="bg-primary p-6 text-on-primary flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-md">
+            <span class="material-symbols-outlined">smart_toy</span>
+          </div>
+          <div>
+            <p class="font-bold">Yoltek Assistant</p>
+            <p class="text-[10px] opacity-80 uppercase tracking-widest font-medium">En línea</p>
+          </div>
+        </div>
+        <button class="hover:bg-white/10 rounded-full p-2 transition-colors" id="chat-close" aria-label="Cerrar chat">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <div class="p-6 bg-surface-container-lowest/50 space-y-4 h-80 overflow-y-auto" id="chat-messages">
+        <div class="bg-surface-container p-4 rounded-2xl rounded-tl-none text-on-surface max-w-[85%] border border-white/5">
+          ¡Hola! 👋 Soy el asistente digital de Yoltek. Para empezar, ¿cuál es tu nombre y correo?
+        </div>
+      </div>
+
+      <div class="p-6 bg-surface-container border-t border-white/10">
+
+        <!-- Paso 1: nombre y correo -->
+        <form class="space-y-3" id="chat-step-contact" novalidate>
+          <input
+            class="w-full bg-background border border-white/10 rounded-xl px-5 py-3 text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Tu nombre"
+            type="text"
+            id="chat-name"
+            aria-label="Tu nombre"
+            required
+          />
+          <input
+            class="w-full bg-background border border-white/10 rounded-xl px-5 py-3 text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Tu correo electrónico"
+            type="email"
+            id="chat-email"
+            aria-label="Tu correo electrónico"
+            required
+          />
+          <button
+            class="w-full bg-primary-container text-on-primary-container py-3 rounded-xl font-bold hover:bg-primary hover:text-on-primary transition-colors"
+            type="submit"
+          >
+            Continuar
+          </button>
+        </form>
+
+        <!-- Paso 2: qué necesita el cliente -->
+        <form class="flex gap-2 hidden" id="chat-step-message">
+          <input
+            class="flex-1 bg-background border border-white/10 rounded-xl px-5 py-3 text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Cuéntame qué necesitas..."
+            type="text"
+            id="chat-message-input"
+            aria-label="Descripción de tu necesidad"
+            required
+          />
+          <button
+            class="bg-primary-container text-on-primary-container px-5 rounded-xl font-bold hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center"
+            type="submit"
+            aria-label="Enviar mensaje"
+          >
+            <span class="material-symbols-outlined">send</span>
+          </button>
+        </form>
+
+        <!-- Paso 3: nombre de la empresa y envío final -->
+        <form class="space-y-3 hidden" id="chat-step-company" novalidate>
+          <input
+            class="w-full bg-background border border-white/10 rounded-xl px-5 py-3 text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Nombre de tu empresa"
+            type="text"
+            id="chat-company"
+            aria-label="Nombre de tu empresa"
+            required
+          />
+
+          <p class="text-sm hidden" id="chat-form-feedback" role="status" aria-live="polite"></p>
+
+          <button
+            class="w-full bg-primary-container text-on-primary-container py-3 rounded-xl font-bold hover:bg-primary hover:text-on-primary transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+            type="submit"
+            id="chat-form-submit"
+          >
+            Enviar solicitud
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- SDK de EmailJS: permite enviar el formulario por correo sin backend -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/emailjs-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
